@@ -210,8 +210,20 @@
       "csvUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSIc1_e33TkbvBeg04rOebRT_FeR5GjuBNpU5ROaXdw2EknQjZzeuza28g_xPb0yLbkHzU03yBMH8x9/pub?output=csv",
       "featured": "Arsenal v Man City",
       "featuredResult": {
-        "firstTeam": "",
-        "firstScorer": ""
+        "firstTeam": "Man City",
+        "firstScorer": "Erling Haaland"
+      },
+      "results": {
+        "Arsenal v Man City": "2-2",
+        "Nottingham v Chelsea": "3-2",
+        "Leeds United v Coventry City": "3-0",
+        "Man United v Brentford": "0-4",
+        "Ipswich Town v Aston Villa": "2-2",
+        "Everton v Liverpool": "1-1",
+        "Fulham v Bournemouth": "1-2",
+        "Brighton Hove v Newcastle": "0-1",
+        "Sunderland v Tottenham": "0-2",
+        "Crystal Palace v Hull City": "2-3"
       }
     }
   ]
