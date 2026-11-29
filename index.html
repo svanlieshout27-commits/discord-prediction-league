@@ -199,6 +199,17 @@
   .motm-past-h{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:16px 0 6px}
   .motm-past{display:flex;justify-content:space-between;font-size:13.5px;padding:6px 2px;border-top:1px solid var(--line)}
 
+  .badgewrap{padding:12px 18px 18px}
+  .badge-legend{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:12px;margin-bottom:6px;border-bottom:1px solid var(--line)}
+  .badge-leg{font-size:11.5px;color:var(--muted);background:#f7f9fc;border:1px solid var(--line);border-radius:999px;padding:3px 9px;cursor:help}
+  .badge-players{display:flex;flex-direction:column}
+  .badge-row{display:flex;align-items:center;gap:12px;padding:9px 2px;border-top:1px solid var(--line)}
+  .badge-row:first-child{border-top:none}
+  .badge-name{flex:0 0 110px;font-weight:700;color:var(--ink);font-size:14px}
+  .badge-chips{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .badge-chip{font-size:18px;line-height:1;cursor:help;filter:drop-shadow(0 1px 1px rgba(0,0,0,.12))}
+  .badge-none{font-size:12px;color:var(--muted);font-style:italic}
+
   .rules{padding:16px 20px;font-size:14.5px}
   .rules ul{margin:10px 0 0;padding-left:20px}
   .rules li{margin:5px 0}
@@ -282,6 +293,12 @@
     <div class="motmwrap" id="motmBody"></div>
   </div>
 
+  <div class="card" id="badges">
+    <h2><span class="bar"></span> Achievement Badges</h2>
+    <div class="cupnote">Unlockable trophies, backdated across the whole season. Hover a badge to see how it's earned.</div>
+    <div class="badgewrap" id="badgeBody"></div>
+  </div>
+
   <div class="card" id="howto">
     <h2><span class="bar"></span> How to Play</h2>
     <div class="rules">
@@ -330,6 +347,7 @@
         <li>🃏 <b>4 Jokers per season</b> — up from 2, so you can double up on more big weeks.</li>
         <li>⭐ <b>Featured “Game of the Week” bonus</b> — on marquee weeks, call the <b>first team to score</b> and the <b>first goalscorer</b> for <b>+5 each</b>.</li>
         <li>🗓️ <b>Kickoff times &amp; dates</b> — every fixture now shows when it's played (UK time), then flips to the live score.</li>
+        <li>🏅 <b>Achievement Badges</b> — unlockable trophies (exact merchant, banker boss, upset caller, gameweek winner & more), backdated across the whole season. See the new card.</li>
         <li>↕️ <b>Position movers</b> — the table now shows how far each player has risen (<span style="color:#1a9d53;font-weight:800">▲</span> green) or fallen (<span style="color:#d23b3b;font-weight:800">▼</span> red) since last gameweek, and tags <b>NEW</b> entrants.</li>
         <li>🃏 <b>Jokers remaining</b> — each name now shows how many jokers that player has left for the season (<b>🃏</b> + number).</li>
         <li>👑 <b>Manager of the Month</b> (from GW8) — most coupon points across a calendar month wins the monthly crown. First one decided end of October.</li>
@@ -402,7 +420,6 @@ const UPCOMING = [
    ============================================================================ */
 const ROADMAP = [
   { when:"Dec · GW13–16", title:"Manager of the Month — December", desc:"Festive-period form guide — December's crown on the line.", status:"soon" },
-  { when:"From GW13", title:"Achievement Badges", desc:"Unlockable trophies: exact merchant, banker streak, upset caller — backdated across the whole season.", status:"soon" },
   { when:"GW19",    title:"Mid-Season Awards",  desc:"Halfway recap — best and worst calls of the season so far.",   status:"planned" },
   { when:"GW21–23", title:"The Plate",          desc:"Second-chance knockout for those knocked out of the cup early.", status:"planned" },
   { when:"GW27",    title:"Category Leaders",   desc:"Mini-tables: most exacts, best banker, most bonus points.",    status:"planned" },
@@ -813,6 +830,72 @@ function computeCup(){
     }
   }
 })();
+
+/* ---------- achievement badges (backdated across the whole season) ---------- */
+const BADGES = [
+  { id:"cup",     icon:"🏆", name:"Cup Winner",      crit:"Won the Sig in Japan Cup" },
+  { id:"monarch", icon:"👑", name:"Monthly Monarch", crit:"Won a Manager of the Month" },
+  { id:"gwwin",   icon:"🔥", name:"Gameweek Winner", crit:"Topped the table in any gameweek" },
+  { id:"exact",   icon:"🎯", name:"Exact Merchant",  crit:"8+ exact scorelines this season" },
+  { id:"banker",  icon:"🏦", name:"Banker Boss",     crit:"7+ bankers landed (right result on your banked game)" },
+  { id:"spoton",  icon:"💎", name:"Spot On",         crit:"Landed an exact-score banker (an 8-pointer)" },
+  { id:"upset",   icon:"💥", name:"Upset Caller",    crit:"6+ correct calls against the room's majority" },
+  { id:"joker",   icon:"🃏", name:"Joker Master",    crit:"A jokered gameweek worth 30+ points" },
+  { id:"ever",    icon:"📅", name:"Ever-Present",    crit:"Entered every gameweek that's been played" },
+];
+function computeBadges(){
+  const earned={}, bankLand={}, upsetN={}, entered={};
+  PREDICTIONS.forEach(p=>{ earned[p.name]=new Set(); bankLand[p.name]=0; upsetN[p.name]=0; entered[p.name]=0; });
+  const byName={}; scored.forEach(s=>byName[s.name]=s);
+  if(typeof CUP!=='undefined' && CUP.champion && earned[CUP.champion]) earned[CUP.champion].add("cup");
+  if(typeof MOTM!=='undefined' && MOTM.winners) MOTM.winners.forEach(w=>{ if(earned[w.winner]) earned[w.winner].add("monarch"); });
+  let startedRounds=0;
+  ROUNDS.forEach(r=>{
+    const started = r.fixtures.some(f=>f.played); if(started) startedRounds++;
+    const maj=r.fixtures.map((f,fi)=>{
+      const t={}; PREDICTIONS.forEach(p=>{ const pr=p.picks[r.id]&&p.picks[r.id][fi]; if(pr){ const o=outcome(pr.hg,pr.ag); t[o]=(t[o]||0)+1; } });
+      let b=null,bc=0; for(const k in t){ if(t[k]>bc){ bc=t[k]; b=k; } } return b;
+    });
+    let top=0; scored.forEach(s=>{ const rd=s.rounds.find(x=>x.id===r.id); if(rd&&rd.hasPicks&&rd.sub>top) top=rd.sub; });
+    if(top>0) scored.forEach(s=>{ const rd=s.rounds.find(x=>x.id===r.id); if(rd&&rd.hasPicks&&rd.sub===top) earned[s.name].add("gwwin"); });
+    PREDICTIONS.forEach(p=>{
+      const preds=p.picks[r.id]; if(!preds||!preds.length) return;
+      if(started) entered[p.name]++;
+      const bIdx = p.bankers ? p.bankers[r.id] : undefined;
+      r.fixtures.forEach((f,fi)=>{
+        if(f.hg==null) return; const pr=preds[fi]; if(!pr) return;
+        const exact = pr.hg===f.hg && pr.ag===f.ag;
+        const ok = outcome(pr.hg,pr.ag)===outcome(f.hg,f.ag);
+        if(fi===bIdx){ if(ok) bankLand[p.name]++; if(exact) earned[p.name].add("spoton"); }
+        if(ok && maj[fi] && outcome(f.hg,f.ag)!==maj[fi]) upsetN[p.name]++;
+      });
+      const rd = byName[p.name] && byName[p.name].rounds.find(x=>x.id===r.id);
+      if(rd && rd.jokerOn && rd.sub>=30) earned[p.name].add("joker");
+    });
+  });
+  scored.forEach(s=>{
+    if(s.exact>=8) earned[s.name].add("exact");
+    if(bankLand[s.name]>=7) earned[s.name].add("banker");
+    if(upsetN[s.name]>=6) earned[s.name].add("upset");
+    if(startedRounds>0 && entered[s.name]>=startedRounds) earned[s.name].add("ever");
+  });
+  return earned;
+}
+const badgeWrap=document.getElementById("badgeBody");
+if(badgeWrap){
+  const earned=computeBadges();
+  let html='<div class="badge-legend">'+BADGES.map(b=>`<span class="badge-leg" title="${esc(b.crit)}">${b.icon} ${esc(b.name)}</span>`).join("")+'</div>';
+  const list=scored.map(s=>({ n:s.name, ids:[...earned[s.name]] })).sort((a,b)=> b.ids.length-a.ids.length);
+  html+='<div class="badge-players">';
+  list.forEach(pl=>{
+    html+=`<div class="badge-row"><span class="badge-name">${esc(pl.n)}</span><span class="badge-chips">`;
+    if(pl.ids.length){ BADGES.forEach(b=>{ if(pl.ids.includes(b.id)) html+=`<span class="badge-chip" title="${esc(b.name)} — ${esc(b.crit)}">${b.icon}</span>`; }); }
+    else html+='<span class="badge-none">no badges yet</span>';
+    html+=`</span></div>`;
+  });
+  html+='</div>';
+  badgeWrap.innerHTML=html;
+}
 
 /* coming-up featured games */
 const upList=document.getElementById("upcomingList");
