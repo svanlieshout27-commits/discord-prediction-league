@@ -228,6 +228,21 @@ for(const rd of cfg.rounds){
       };
     }
   }
+
+  // correct individual picks for a CSV entry (fix a typo'd score). Applied after
+  // the CSV is read. config:  "pickFix": { "PlayerName": { "Home v Away": "1-1", ... } }
+  if(rd.pickFix){
+    for(const [rawName, fixes] of Object.entries(rd.pickFix)){
+      const p = players.get(canonName(rawName).toLowerCase());
+      if(!p || !p.picks[rd.id]) continue;
+      for(const [fxName, score] of Object.entries(fixes)){
+        let idx=fixtures.findIndex(f=>`${f.home} v ${f.away}`===fxName);
+        if(idx<0) idx=fixtures.findIndex(f=>fxName.toLowerCase().startsWith(f.home.toLowerCase()));
+        const m=typeof score==="string" && score.match(/^\s*(\d+)\s*-\s*(\d+)\s*$/);
+        if(idx>=0 && m) p.picks[rd.id][idx]={ hg:+m[1], ag:+m[2] };
+      }
+    }
+  }
 }
 
 /* sticky results — never lose a result we've already recorded, even if the feed
