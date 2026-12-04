@@ -237,6 +237,17 @@
           "Tottenham v Fulham": "0-0"
         }
       }
+    },
+    {
+      "id": "GW14",
+      "label": "Gameweek 14",
+      "matchday": 14,
+      "csvUrl": "PASTE_YOUR_GW14_CSV_LINK_HERE",
+      "featured": "Tottenham v Arsenal",
+      "featuredResult": {
+        "firstTeam": "",
+        "firstScorer": ""
+      }
     }
   ]
 }
