@@ -242,11 +242,16 @@
       "id": "GW14",
       "label": "Gameweek 14",
       "matchday": 14,
-      "csvUrl": "PASTE_YOUR_GW14_CSV_LINK_HERE",
+      "csvUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT0-cqhKmRfxIa7Hv0fuCR4KLPkZyN3MoznynEZiglc75mhF_eynLke_pQzNzYkBC7EtxC4iqDWOqGI/pub?output=csv",
       "featured": "Tottenham v Arsenal",
       "featuredResult": {
         "firstTeam": "",
         "firstScorer": ""
+      },
+      "pickFix": {
+        "Gazman": {
+          "Everton v Fulham": "2-1"
+        }
       }
     }
   ]
