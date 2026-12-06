@@ -265,6 +265,17 @@
         "Everton v Fulham": "2-2",
         "Tottenham v Arsenal": "1-1"
       }
+    },
+    {
+      "id": "GW15",
+      "label": "Gameweek 15",
+      "matchday": 15,
+      "csvUrl": "PASTE_YOUR_GW15_CSV_LINK_HERE",
+      "featured": "Man City v Chelsea",
+      "featuredResult": {
+        "firstTeam": "",
+        "firstScorer": ""
+      }
     }
   ]
 }
