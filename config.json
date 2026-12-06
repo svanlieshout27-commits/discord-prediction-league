@@ -245,13 +245,25 @@
       "csvUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vT0-cqhKmRfxIa7Hv0fuCR4KLPkZyN3MoznynEZiglc75mhF_eynLke_pQzNzYkBC7EtxC4iqDWOqGI/pub?output=csv",
       "featured": "Tottenham v Arsenal",
       "featuredResult": {
-        "firstTeam": "",
-        "firstScorer": ""
+        "firstTeam": "Tottenham",
+        "firstScorer": "Mohammed Kudus"
       },
       "pickFix": {
         "Gazman": {
           "Everton v Fulham": "2-1"
         }
+      },
+      "results": {
+        "Chelsea v Liverpool": "3-0",
+        "Man United v Coventry City": "3-1",
+        "Leeds United v Ipswich Town": "2-1",
+        "Bournemouth v Hull City": "0-2",
+        "Aston Villa v Crystal Palace": "3-3",
+        "Nottingham v Brighton Hove": "0-0",
+        "Brentford v Man City": "1-1",
+        "Newcastle v Sunderland": "0-1",
+        "Everton v Fulham": "2-2",
+        "Tottenham v Arsenal": "1-1"
       }
     }
   ]
