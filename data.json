@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12 03:57 UTC",
+  "lastUpdated": "2026-12-12 16:54 UTC",
   "rounds": [
     {
       "id": "GW1",
@@ -1367,7 +1367,8 @@
         "GW10": 2,
         "GW12": 1,
         "GW13": 1,
-        "GW14": 1
+        "GW14": 1,
+        "GW15": 6
       },
       "jokers": [
         "GW3",
@@ -1878,6 +1879,48 @@
             "hg": 1,
             "ag": 3
           }
+        ],
+        "GW15": [
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "hg": 1,
+            "ag": 3
+          },
+          {
+            "hg": 3,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "hg": 3,
+            "ag": 1
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          }
         ]
       },
       "bonus": {
@@ -1908,6 +1951,10 @@
         "GW14": {
           "firstTeam": "Arsenal",
           "firstScorer": "Odegaard"
+        },
+        "GW15": {
+          "firstTeam": "Man City",
+          "firstScorer": "Haaland"
         }
       }
     },
@@ -1927,7 +1974,8 @@
         "GW11": 0,
         "GW12": 1,
         "GW13": 1,
-        "GW14": 1
+        "GW14": 1,
+        "GW15": 1
       },
       "jokers": [
         "GW14"
@@ -2520,6 +2568,48 @@
             "hg": 1,
             "ag": 3
           }
+        ],
+        "GW15": [
+          {
+            "hg": 1,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 1
+          },
+          {
+            "hg": 1,
+            "ag": 3
+          },
+          {
+            "hg": 2,
+            "ag": 2
+          },
+          {
+            "hg": 1,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "hg": 3,
+            "ag": 1
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 1,
+            "ag": 1
+          },
+          {
+            "hg": 0,
+            "ag": 1
+          }
         ]
       },
       "bonus": {
@@ -2558,6 +2648,10 @@
         "GW14": {
           "firstTeam": "Arsenal",
           "firstScorer": "Madueke"
+        },
+        "GW15": {
+          "firstTeam": "Man City",
+          "firstScorer": "Haaland"
         }
       }
     },
@@ -2577,7 +2671,8 @@
         "GW11": 3,
         "GW12": 0,
         "GW13": 4,
-        "GW14": 1
+        "GW14": 1,
+        "GW15": 6
       },
       "jokers": [
         "GW2",
@@ -3171,6 +3266,48 @@
             "hg": 1,
             "ag": 3
           }
+        ],
+        "GW15": [
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 2,
+            "ag": 1
+          },
+          {
+            "hg": 0,
+            "ag": 2
+          },
+          {
+            "hg": 2,
+            "ag": 2
+          },
+          {
+            "hg": 1,
+            "ag": 1
+          },
+          {
+            "hg": 3,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "hg": 2,
+            "ag": 2
+          }
         ]
       },
       "bonus": {
@@ -3209,6 +3346,10 @@
         "GW14": {
           "firstTeam": "Arsenal",
           "firstScorer": "Saka"
+        },
+        "GW15": {
+          "firstTeam": "Man City",
+          "firstScorer": "Haaland"
         }
       }
     },
@@ -3228,11 +3369,13 @@
         "GW11": 1,
         "GW12": 7,
         "GW13": 1,
-        "GW14": 7
+        "GW14": 7,
+        "GW15": 1
       },
       "jokers": [
         "GW1",
-        "GW8"
+        "GW8",
+        "GW15"
       ],
       "picks": {
         "GW1": [
@@ -3822,6 +3965,48 @@
             "hg": 1,
             "ag": 2
           }
+        ],
+        "GW15": [
+          {
+            "hg": 2,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 2,
+            "ag": 2
+          },
+          {
+            "hg": 1,
+            "ag": 1
+          },
+          {
+            "hg": 3,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "hg": 3,
+            "ag": 1
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 2,
+            "ag": 2
+          }
         ]
       },
       "bonus": {
@@ -3860,6 +4045,10 @@
         "GW14": {
           "firstTeam": "Tottenham",
           "firstScorer": "Maddison"
+        },
+        "GW15": {
+          "firstTeam": "Chelsea",
+          "firstScorer": "Palmer"
         }
       }
     },
@@ -3879,7 +4068,8 @@
         "GW11": 7,
         "GW12": 3,
         "GW13": 9,
-        "GW14": 2
+        "GW14": 2,
+        "GW15": 0
       },
       "jokers": [],
       "picks": {
@@ -4464,6 +4654,48 @@
             "hg": 1,
             "ag": 3
           }
+        ],
+        "GW15": [
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 3,
+            "ag": 1
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 2,
+            "ag": 1
+          },
+          {
+            "hg": 1,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "hg": 2,
+            "ag": 1
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          }
         ]
       },
       "bonus": {
@@ -4502,6 +4734,10 @@
         "GW14": {
           "firstTeam": "Arsenal",
           "firstScorer": "Havertz"
+        },
+        "GW15": {
+          "firstTeam": "Man City",
+          "firstScorer": "Haaland"
         }
       }
     },
@@ -4521,7 +4757,8 @@
         "GW11": 8,
         "GW12": 1,
         "GW13": 1,
-        "GW14": 6
+        "GW14": 6,
+        "GW15": 8
       },
       "jokers": [
         "GW8"
@@ -5114,6 +5351,48 @@
             "hg": 1,
             "ag": 2
           }
+        ],
+        "GW15": [
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "hg": 1,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 1
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 3,
+            "ag": 1
+          },
+          {
+            "hg": 3,
+            "ag": 1
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 0,
+            "ag": 2
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          }
         ]
       },
       "bonus": {
@@ -5152,6 +5431,10 @@
         "GW14": {
           "firstTeam": "Arsenal",
           "firstScorer": "Kai Havertz"
+        },
+        "GW15": {
+          "firstTeam": "Man City",
+          "firstScorer": "Haaland"
         }
       }
     },
@@ -5170,12 +5453,14 @@
         "GW10": 4,
         "GW12": 4,
         "GW13": 4,
-        "GW14": 4
+        "GW14": 4,
+        "GW15": 6
       },
       "jokers": [
         "GW1",
         "GW7",
-        "GW10"
+        "GW10",
+        "GW15"
       ],
       "picks": {
         "GW1": [
@@ -5717,6 +6002,48 @@
             "hg": 0,
             "ag": 2
           }
+        ],
+        "GW15": [
+          {
+            "hg": 0,
+            "ag": 2
+          },
+          {
+            "hg": 3,
+            "ag": 0
+          },
+          {
+            "hg": 1,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "hg": 3,
+            "ag": 0
+          },
+          {
+            "hg": 0,
+            "ag": 1
+          },
+          {
+            "hg": 0,
+            "ag": 2
+          },
+          {
+            "hg": 0,
+            "ag": 3
+          }
         ]
       },
       "bonus": {
@@ -5751,6 +6078,10 @@
         "GW14": {
           "firstTeam": "Arsenal",
           "firstScorer": "Rice"
+        },
+        "GW15": {
+          "firstTeam": "Man City",
+          "firstScorer": "Haaland"
         }
       }
     },
@@ -5769,7 +6100,8 @@
         "GW11": 1,
         "GW12": 0,
         "GW13": 9,
-        "GW14": 0
+        "GW14": 0,
+        "GW15": 7
       },
       "jokers": [
         "GW6",
@@ -6322,6 +6654,48 @@
             "hg": 2,
             "ag": 2
           }
+        ],
+        "GW15": [
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 3,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 2
+          },
+          {
+            "hg": 3,
+            "ag": 4
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 1,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "hg": 1,
+            "ag": 3
+          },
+          {
+            "hg": 1,
+            "ag": 5
+          },
+          {
+            "hg": 1,
+            "ag": 3
+          }
         ]
       },
       "bonus": {
@@ -6360,6 +6734,10 @@
         "GW14": {
           "firstTeam": "Arsenal",
           "firstScorer": "Havertz"
+        },
+        "GW15": {
+          "firstTeam": "Chelsea",
+          "firstScorer": "Palmer"
         }
       }
     },
@@ -6371,7 +6749,8 @@
         "GW11": 7,
         "GW12": 9,
         "GW13": 1,
-        "GW14": 2
+        "GW14": 2,
+        "GW15": 6
       },
       "jokers": [
         "GW9",
@@ -6629,6 +7008,48 @@
             "hg": 1,
             "ag": 2
           }
+        ],
+        "GW15": [
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 2,
+            "ag": 1
+          },
+          {
+            "hg": 1,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 1
+          },
+          {
+            "hg": 2,
+            "ag": 0
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          },
+          {
+            "hg": 1,
+            "ag": 2
+          }
         ]
       },
       "bonus": {
@@ -6647,6 +7068,10 @@
         "GW14": {
           "firstTeam": "Arsenal",
           "firstScorer": "Kai Havertz"
+        },
+        "GW15": {
+          "firstTeam": "Man City",
+          "firstScorer": "Erling Haaland"
         }
       }
     }
