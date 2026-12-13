@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13 18:01 UTC",
+  "lastUpdated": "2026-12-13 21:03 UTC",
   "rounds": [
     {
       "id": "GW1",
@@ -1323,17 +1323,17 @@
         {
           "home": "Coventry City",
           "away": "Aston Villa",
-          "hg": null,
-          "ag": null,
-          "played": false,
+          "hg": 0,
+          "ag": 6,
+          "played": true,
           "kickoff": "2026-12-13T16:30:00Z"
         },
         {
           "home": "Crystal Palace",
           "away": "Man United",
-          "hg": null,
-          "ag": null,
-          "played": false,
+          "hg": 2,
+          "ag": 1,
+          "played": true,
           "kickoff": "2026-12-13T19:00:00Z"
         },
         {
