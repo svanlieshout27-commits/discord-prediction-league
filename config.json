@@ -273,8 +273,14 @@
       "csvUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vREq0wQxPgF107j2CiFL0-vdIRmIQHybMi-PO8ySem30XnygkJ_q4qb_yz6Qt8x48LsFEe1AFM76sMX/pub?output=csv",
       "featured": "Man City v Chelsea",
       "featuredResult": {
-        "firstTeam": "",
-        "firstScorer": ""
+        "firstTeam": "Chelsea",
+        "firstScorer": "Levi Colwill"
+      },
+      "results": {
+        "Ipswich Town v Newcastle": "0-3",
+        "Liverpool v Leeds United": "0-0",
+        "Fulham v Brentford": "0-2",
+        "Man City v Chelsea": "3-3"
       }
     }
   ]
