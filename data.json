@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15 08:17 UTC",
+  "lastUpdated": "2026-12-15 09:17 UTC",
   "rounds": [
     {
       "id": "GW1",
@@ -1349,6 +1349,97 @@
       "featuredResult": {
         "firstTeam": "Chelsea",
         "firstScorer": "Levi Colwill"
+      }
+    },
+    {
+      "id": "GW16",
+      "label": "Gameweek 16",
+      "fixtures": [
+        {
+          "home": "Brentford",
+          "away": "Newcastle",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2026-12-19T12:30:00Z"
+        },
+        {
+          "home": "Leeds United",
+          "away": "Fulham",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2026-12-19T15:00:00Z"
+        },
+        {
+          "home": "Man City",
+          "away": "Hull City",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2026-12-19T15:00:00Z"
+        },
+        {
+          "home": "Bournemouth",
+          "away": "Coventry City",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2026-12-19T15:00:00Z"
+        },
+        {
+          "home": "Liverpool",
+          "away": "Tottenham",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2026-12-19T17:30:00Z"
+        },
+        {
+          "home": "Brighton Hove",
+          "away": "Ipswich Town",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2026-12-20T14:00:00Z"
+        },
+        {
+          "home": "Nottingham",
+          "away": "Everton",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2026-12-20T14:00:00Z"
+        },
+        {
+          "home": "Sunderland",
+          "away": "Crystal Palace",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2026-12-20T14:00:00Z"
+        },
+        {
+          "home": "Arsenal",
+          "away": "Man United",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2026-12-20T16:30:00Z"
+        },
+        {
+          "home": "Chelsea",
+          "away": "Aston Villa",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2026-12-21T20:00:00Z"
+        }
+      ],
+      "featured": "Arsenal v Man United",
+      "featuredResult": {
+        "firstTeam": "",
+        "firstScorer": ""
       }
     }
   ],
