@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14 02:20 UTC",
+  "lastUpdated": "2026-12-15 00:57 UTC",
   "rounds": [
     {
       "id": "GW1",
@@ -1339,9 +1339,9 @@
         {
           "home": "Hull City",
           "away": "Tottenham",
-          "hg": null,
-          "ag": null,
-          "played": false,
+          "hg": 2,
+          "ag": 0,
+          "played": true,
           "kickoff": "2026-12-14T20:00:00Z"
         }
       ],
