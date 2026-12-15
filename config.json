@@ -285,6 +285,17 @@
         "Arsenal v Bournemouth": "4-1",
         "Brighton Hove v Everton": "2-1"
       }
+    },
+    {
+      "id": "GW16",
+      "label": "Gameweek 16",
+      "matchday": 16,
+      "csvUrl": "PASTE_YOUR_GW16_CSV_LINK_HERE",
+      "featured": "Arsenal v Man United",
+      "featuredResult": {
+        "firstTeam": "",
+        "firstScorer": ""
+      }
     }
   ]
 }
