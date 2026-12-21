@@ -293,13 +293,25 @@
       "csvUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSNKkJB0BHFN-qEvHJDAOoY6PMfm4RKzTlWatEtwswABMKQcbYKgXk1P38UYCzCWc6_dKVPvrrJTMu1/pub?output=csv",
       "featured": "Arsenal v Man United",
       "featuredResult": {
-        "firstTeam": "",
-        "firstScorer": ""
+        "firstTeam": "Arsenal",
+        "firstScorer": "Christos Tzolis"
       },
       "pickFix": {
         "Zandermc": {
           "Leeds United v Fulham": "1-0"
         }
+      },
+      "results": {
+        "Brentford v Newcastle": "1-4",
+        "Man City v Hull City": "2-1",
+        "Leeds United v Fulham": "3-0",
+        "Bournemouth v Coventry City": "1-1",
+        "Liverpool v Tottenham": "2-1",
+        "Brighton Hove v Ipswich Town": "4-0",
+        "Nottingham v Everton": "2-1",
+        "Sunderland v Crystal Palace": "2-2",
+        "Arsenal v Man United": "3-2",
+        "Chelsea v Aston Villa": "0-2"
       }
     }
   ]
