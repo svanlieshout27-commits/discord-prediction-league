@@ -313,6 +313,17 @@
         "Arsenal v Man United": "3-2",
         "Chelsea v Aston Villa": "0-2"
       }
+    },
+    {
+      "id": "GW17",
+      "label": "Gameweek 17",
+      "matchday": 17,
+      "csvUrl": "PASTE_YOUR_GW17_CSV_LINK_HERE",
+      "featured": "Aston Villa v Leeds United",
+      "featuredResult": {
+        "firstTeam": "",
+        "firstScorer": ""
+      }
     }
   ]
 }
