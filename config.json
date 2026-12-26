@@ -318,11 +318,21 @@
       "id": "GW17",
       "label": "Gameweek 17",
       "matchday": 17,
-      "csvUrl": "PASTE_YOUR_GW17_CSV_LINK_HERE",
+      "csvUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSgxfinvKhby3uZEVTW8DqmkzREMfg3MdVf73WOPmtCwn6p5CIWkO-hGO9o0nPBNqH3l0MtMzIehGBg/pub?output=csv",
       "featured": "Aston Villa v Leeds United",
       "featuredResult": {
-        "firstTeam": "",
-        "firstScorer": ""
+        "firstTeam": "Aston Villa",
+        "firstScorer": "Jackson"
+      },
+      "void": {
+        "Cowan": [
+          "Aston Villa v Leeds United"
+        ]
+      },
+      "pickFix": {
+        "Zandermc": {
+          "Tottenham v Bournemouth": "1-2"
+        }
       }
     }
   ]
