@@ -220,8 +220,10 @@ for(const rd of cfg.rounds){
     if(iJoker>=0 && (row[iJoker]||"").trim().toLowerCase()==="yes"){
       if(!p.jokers.includes(rd.id)) p.jokers.push(rd.id);
     }
-    // featured-game bonus predictions (only if the round has a featured game)
-    if(featured && (iFirstTeam.length || iFirstScorer.length)){
+    // featured-game bonus predictions (only if the round has a featured game).
+    // If this player voided the featured game (e.g. late entry), their bonus doesn't count.
+    const featuredVoided = rd.void && rd.void[name] && rd.void[name].some(v=> v===featured || (featured && featured.toLowerCase().startsWith(v.toLowerCase().split(" v ")[0])));
+    if(featured && !featuredVoided && (iFirstTeam.length || iFirstScorer.length)){
       p.bonus[rd.id] = {
         firstTeam:   firstFilled(row, iFirstTeam),
         firstScorer: firstFilled(row, iFirstScorer)
