@@ -351,7 +351,7 @@
       "id": "GW18",
       "label": "Gameweek 18",
       "matchday": 18,
-      "csvUrl": "PASTE_YOUR_GW18_CSV_LINK_HERE",
+      "csvUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ9UOh8c3b4u7qJo81d0bbgJwS3iT1w4la5HbaQ5FTGiUoz4ajwsMo9sRObMQOxBp05NGF4umH2cd2w/pub?output=csv",
       "featured": "Crystal Palace v Bournemouth",
       "featuredResult": {
         "firstTeam": "",
