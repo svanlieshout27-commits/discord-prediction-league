@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30 23:53 UTC",
+  "lastUpdated": "2026-12-31 09:48 UTC",
   "rounds": [
     {
       "id": "GW1",
@@ -1619,6 +1619,97 @@
         }
       ],
       "featured": "Crystal Palace v Bournemouth",
+      "featuredResult": {
+        "firstTeam": "Bournemouth",
+        "firstScorer": "David Brooks"
+      }
+    },
+    {
+      "id": "GW19",
+      "label": "Gameweek 19",
+      "fixtures": [
+        {
+          "home": "Leeds United",
+          "away": "Everton",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2027-01-01T20:00:00Z"
+        },
+        {
+          "home": "Brighton Hove",
+          "away": "Man United",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2027-01-02T12:30:00Z"
+        },
+        {
+          "home": "Brentford",
+          "away": "Crystal Palace",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2027-01-02T15:00:00Z"
+        },
+        {
+          "home": "Arsenal",
+          "away": "Ipswich Town",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2027-01-02T15:00:00Z"
+        },
+        {
+          "home": "Sunderland",
+          "away": "Hull City",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2027-01-02T15:00:00Z"
+        },
+        {
+          "home": "Liverpool",
+          "away": "Coventry City",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2027-01-02T15:00:00Z"
+        },
+        {
+          "home": "Nottingham",
+          "away": "Fulham",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2027-01-02T15:00:00Z"
+        },
+        {
+          "home": "Bournemouth",
+          "away": "Aston Villa",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2027-01-02T17:30:00Z"
+        },
+        {
+          "home": "Chelsea",
+          "away": "Newcastle",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2027-01-03T14:00:00Z"
+        },
+        {
+          "home": "Man City",
+          "away": "Tottenham",
+          "hg": null,
+          "ag": null,
+          "played": false,
+          "kickoff": "2027-01-03T16:30:00Z"
+        }
+      ],
+      "featured": "Man City v Tottenham",
       "featuredResult": {
         "firstTeam": "",
         "firstScorer": ""
