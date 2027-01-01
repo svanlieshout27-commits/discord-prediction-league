@@ -374,7 +374,7 @@
       "id": "GW19",
       "label": "Gameweek 19",
       "matchday": 19,
-      "csvUrl": "PASTE_YOUR_GW19_CSV_LINK_HERE",
+      "csvUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vTOWRRJqZM8Llg1DaZG2EOtKhYtz_BQf4axT31n-Nqxg85qrw4AwtPXYstYOhJygSXH4N5qFuwVFM7c/pub?output=csv",
       "featured": "Man City v Tottenham",
       "featuredResult": {
         "firstTeam": "",
