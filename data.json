@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02 00:29 UTC",
+  "lastUpdated": "2027-01-02 10:32 UTC",
   "rounds": [
     {
       "id": "GW1",
@@ -1631,9 +1631,9 @@
         {
           "home": "Leeds United",
           "away": "Everton",
-          "hg": null,
-          "ag": null,
-          "played": false,
+          "hg": 3,
+          "ag": 1,
+          "played": true,
           "kickoff": "2027-01-01T20:00:00Z"
         },
         {
