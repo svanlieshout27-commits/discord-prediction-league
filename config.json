@@ -379,7 +379,9 @@
       "featuredResult": {
         "firstTeam": "",
         "firstScorer": ""
-      }
+      },
+      "results": {
+        "Leeds United v Everton": "3-1"
     }
   ]
 }
